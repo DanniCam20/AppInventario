@@ -1,5 +1,4 @@
 # 📊 **Inventario Doña Rosa**
----
 
 Aplicación móvil creada en **Kotlin** y **Jetpack Compose** 
 para la administración básica de inventario de Pymes.
@@ -8,7 +7,6 @@ para la administración básica de inventario de Pymes.
 
 ##  ⏺️ **Funcionalidades Principales**
 
----
 
 - **Registro de productos:** Permite llevar el control de los productos
 mediante un pequeño formulario donde se ``registran`` sus datos:
@@ -34,7 +32,6 @@ y ``eliminar`` registros innecesarios.
 
 ## 🛠️ **Tecnologías utilizadas**
 
----
 
 - **Lenguaje:** Kotlin 
 - **Interfaz de usuario:** Jetpack Compose
@@ -45,7 +42,6 @@ y ``eliminar`` registros innecesarios.
 
 ## 📁 **Estructura del proyecto**
 
----
 
 El paquete principal es ``com.example.inventariodonarosa``:
 
@@ -71,8 +67,6 @@ inventariodonarosa/
 ---
 
 ## 🚀**Cómo ejecutar el proyecto**
-
----
 
 1. Clona el repositorio en tu ordenador
 
